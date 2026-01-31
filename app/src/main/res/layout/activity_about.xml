@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#00B894"
+    android:padding="24dp">
+
+    <!-- ICON USER -->
+    <ImageView
+        android:id="@+id/imgUser"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:src="@drawable/ic_user"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"/>
+
+    <!-- NAMA -->
+    <TextView
+        android:id="@+id/tvNama"
+        android:layout_below="@id/imgUser"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Defi Zya Ulazka Setiawan"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1E272E"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- EMAIL -->
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_below="@id/tvNama"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="zyaulazka@gmail.com"
+        android:textSize="14sp"
+        android:textColor="#2D3436"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- DESKRIPSI -->
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_below="@id/tvEmail"
+        android:layout_marginTop="32dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="
+Pernah bingung uang bulanan habis ke mana?
+Tenang, ada Catat.in!
+
+Aplikasi ini membantu kamu mencatat setiap pemasukan dan pengeluaran
+biar keuangan tetap terkontrol.
+
+Desainnya simpel, warnanya cerah,
+dan pastinya gampang dipakai —
+tinggal catat, simpan, pantau!
+
+Dikembangkan sebagai proyek akhir mata kuliah
+Pemrograman 3, aplikasi ini jadi langkah kecil
+menuju pengelolaan keuangan yang lebih pintar."
+        android:textSize="14sp"
+        android:textColor="#1E272E"
+        android:lineSpacingExtra="6dp"/>
+
+    <!-- FLOATING BOTTOM NAV -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="6dp">
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_home"/>
+
+        <ImageView
+            android:id="@+id/navTambah"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginHorizontal="32dp"
+            android:src="@drawable/ic_add"/>
+
+        <ImageView
+            android:id="@+id/navList"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_list"/>
+
+        <ImageView
+            android:id="@+id/navAbout"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="32dp"
+            android:src="@drawable/ic_about"/>
+    </LinearLayout>
+</RelativeLayout>
